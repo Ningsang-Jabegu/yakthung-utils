@@ -1,11 +1,12 @@
 {
   "name": "yakthung-utils",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Foundational open-source utilities for the Limbu (Yakthung) language and Sirijunga script supporting intelligent fallbacks and multi-script handling.",
   "main": "src/index.js",
   "type": "module",
   "scripts": {
-    "test": "node test.js"
+    "test": "node scripts/ci-helper.cjs && node test.js",
+    "postinstall": "node scripts/ci-helper.cjs"
   },
   "keywords": [
     "limbu",
@@ -16,7 +17,7 @@
     "unicode",
     "transliteration"
   ],
-  "author": "Ningsang Jabegu (ᤏᤡᤱᤛᤠᤱ ᤈᤘᤣᤃᤢ)",
+  "author": "Ningsang Jabegu (\u190f\u1921\u1931\u191b\u1920\u1931 \u1908\u1918\u1923\u1903\u1922)",
   "license": "MIT",
   "engines": {
     "node": ">=14.0.0"
