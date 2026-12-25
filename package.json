@@ -1,6 +1,6 @@
 {
   "name": "yakthung-utils",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Foundational open-source utilities for the Limbu (Yakthung) language and Sirijunga script supporting intelligent fallbacks and multi-script handling.",
   "main": "src/index.js",
   "type": "module",
